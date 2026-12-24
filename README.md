@@ -1,28 +1,37 @@
 # Caio Farias
 
-**Desenvolvedor em formação · Bioinformática & Cibersegurança · Campinas, SP**
+**Analista de Dados · BI, automação e agents · Campinas, SP**
 
-Estudante de Ciências Biológicas na Unicamp (ingresso pelo ENEM, conclusão prevista no 2º semestre de 2028). Bolsista CNPq em Bioinformática e Criação de Banco de Dados. Construo software na interseção entre biologia, dados e segurança — com testes, documentação e limites honestos em cada projeto.
+Analista de Dados na Abba Log Transportes desde janeiro de 2023. Trabalho com fretes, custos, dashboards e indicadores para decisão operacional, usando Power BI, Excel, Python e SQL básico. Também construo automações e workflows com agentes de IA, sempre com revisão humana e resultado verificável.
 
-Busco estágio em **desenvolvimento de software, bioinformática ou cibersegurança**. Disponibilidade manhã e tarde em Campinas.
+Estudante de Ciências Biológicas na Unicamp (ingresso pelo ENEM em março de 2024, conclusão prevista no 2º semestre de 2028). A biologia é meu diferencial de longo prazo: dados, bioinformática e segurança de dados sensíveis.
+
+## O que faço
+
+- **BI e dashboards:** Power BI, DAX aplicado, Power Query, Excel, indicadores de fretes, custos, rotas e operação logística.
+- **Dados e automação:** Python, SQL básico em consolidação, Power Automate, tratamento e validação de dados, relatórios recorrentes.
+- **Agents e produtos:** workflows com agentes de IA, APIs, prototipagem rápida com React/Next.js e Django como backend de referência, testes e documentação.
+- **Nuvem e publicação:** Azure e Vercel já utilizados em projetos; GitHub para prova pública do que roda.
 
 ## Projetos em destaque
 
-- **GeneShield** — projeto principal, protótipo em validação: verificação de golpes brasileiros no celular (Pix, WhatsApp, links, QR) com semáforo de risco, sinais explicados e orientação simples; no braço Lab, proteção de pacotes genômicos com pseudonimização de metadados, integridade verificável e auditoria minimizada. Lab com 16 testes automatizados; toolkit FASTA com 11 testes. Não é antivírus, produto médico nem compliance pronto.
-- **Abba Log Transportes** — site institucional e aplicativo operacional de controle e segurança para transportadora em Campinas/TIC: login único por função (motorista, ajudante, escritório, gestor), START/STOP com selfie e GPS, jornada, serviço com data automática e painel do gestor. Em validação interna; versão web publicada para teste e instalação Android em correção. Dados operacionais reais não são publicados.
+- **[Aplicativo-AbbaLog](https://github.com/CaioScientistTI/Aplicativo-AbbaLog)** — site institucional e aplicativo operacional de controle e segurança para transportadora em Campinas/TIC: login por função, START/STOP com selfie e GPS, jornada e painel do gestor. Em validação interna; dados operacionais reais não são publicados.
+- **[dashboard-logistica-fretes](https://github.com/CaioScientistTI/dashboard-logistica-fretes)** — dashboard de logística com indicadores documentados e dados fictícios: entregas no prazo, custo por rota e fretes por cliente.
+- **[GeneShield](https://github.com/CaioScientistTI/GeneShield)** — protótipo anti-golpe brasileiro (Pix, WhatsApp, links, QR) e Lab genômico local com pseudonimização de metadados, integridade verificável e auditoria minimizada. Lab com 16 testes automatizados; toolkit FASTA com 11 testes. Não é antivírus, produto médico nem compliance pronto.
 - **[sensor-telemetry-analyzer](https://github.com/CaioScientistTI/sensor-telemetry-analyzer)** (Python) — telemetria industrial, anomalias por z-score e limites. 4 testes.
+- **[production-oee-tracker](https://github.com/CaioScientistTI/production-oee-tracker)** (C#/.NET 8) — OEE com autoteste.
 - **[embedded-thermal-controller](https://github.com/CaioScientistTI/embedded-thermal-controller)** (C11) — PID com anti-windup e planta térmica simulada.
 - **[can-frame-decoder](https://github.com/CaioScientistTI/can-frame-decoder)** (C++17) — frames CAN, sinais físicos e DTCs, CMake/CTest.
-- **[production-oee-tracker](https://github.com/CaioScientistTI/production-oee-tracker)** (C#/.NET 8) — OEE com autoteste.
-- **[dashboard-logistica-fretes](https://github.com/CaioScientistTI/dashboard-logistica-fretes)** — indicadores de logística com dados fictícios documentados.
 
 ## Como trabalho
 
-Problema primeiro, código depois. Testes automatizados, resultado verificável, sem métrica inflada. Protótipo é chamado de protótipo; limite conhecido é documentado. Padrão: Django como backend de referência, Next.js para sites, arcabouços consolidados de mercado.
+Problema primeiro, código depois. Testes automatizados, resultado verificável, sem métrica inflada. Protótipo é chamado de protótipo; limite conhecido é documentado. Automação acelera, revisão humana decide.
 
 ## Stack
 
-**Python** (principal) · JavaScript · C · C++ · C# · Kotlin · Excel · Power BI · bioinformática · cibersegurança em construção
+**Power BI · DAX · Excel · Python · SQL básico · Power Automate · JavaScript · React/Next.js · Django · Azure · Vercel · Git/GitHub**
+
+Também: C, C++, C#, Kotlin e bioinformática em construção.
 
 ## Contato
 
