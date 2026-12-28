@@ -4,35 +4,33 @@
 
 Analista de Dados na Abba Log Transportes desde janeiro de 2023. Trabalho com fretes, custos, dashboards e indicadores para decisão operacional, usando Power BI, Excel, Python e SQL básico. Também construo automações e workflows com agentes de IA, sempre com revisão humana e resultado verificável.
 
-Estudante de Ciências Biológicas na Unicamp (ingresso pelo ENEM em março de 2024, conclusão prevista no 2º semestre de 2028). A biologia é meu diferencial de longo prazo: dados, bioinformática e segurança de dados sensíveis.
+Estudante de Ciências Biológicas na Unicamp (ingresso pelo ENEM em março de 2024, conclusão prevista no 2º semestre de 2028).
 
-## O que faço
+## Trabalhos recentes
 
-- **BI e dashboards:** Power BI, DAX aplicado, Power Query, Excel, indicadores de fretes, custos, rotas e operação logística.
-- **Dados e automação:** Python, SQL básico em consolidação, Power Automate, tratamento e validação de dados, relatórios recorrentes.
-- **Agents e produtos:** workflows com agentes de IA, APIs, prototipagem rápida com React/Next.js e Django como backend de referência, testes e documentação.
-- **Nuvem e publicação:** Azure e Vercel já utilizados em projetos; GitHub para prova pública do que roda.
+- **Brechó Desapegos Acessíveis** — sistema web para peças únicas: vitrine, provador interativo, sacola/combo, frete por CEP, reserva com prazo e painel da dona. Em teste; pagamento/frete reais ainda em validação. Landing: https://muse.ai/s/brecho-desapegos-acessiveis-xjxu78xix0xnpxsjxz/cMJq2I_ii6DMBAECxIkD8hTGmyHz1h_sXKK8utgccdM · Sistema: https://muse.ai/s/brecho-desapegos-sistema-pxj78xjc1nxvxexl/26iXWSmE7r98-ujxhgnZll8BQmMqxUt_4O8zsmeh144
+- **Presença que Vende** — experiência interativa para pequenos comércios sem site: diagnóstico, jornada Google → Instagram → WhatsApp, oferta piloto e controle de prospects. https://muse.ai/s/presenca-que-vende-pequenos-negocios-xmxw7axpyxoxowki/mUsqOWIDFmEjyaImWjrFXNP9P9DHn-OzvFcr6vsEPCc
+- **[Aplicativo-AbbaLog](https://github.com/CaioScientistTI/Aplicativo-AbbaLog)** — site institucional e aplicativo operacional de controle e segurança para transportadora: login por função, START/STOP, GPS durante jornada e painel do gestor. Em validação interna; dados reais não publicados. Site: https://muse.ai/s/abba-log-transportes-xfn7axt71uxvxjd/Mj2ogziEY1BC3wt3Nu5-QzvLmiqQvcesuFQNTebE8LQ
+- **[GeneShield](https://github.com/CaioScientistTI/GeneShield)** — protótipo anti-golpe brasileiro (Pix, WhatsApp, links, QR) e Lab genômico local. Não é antivírus, produto médico nem compliance pronto.
+- **[dashboard-logistica-fretes](https://github.com/CaioScientistTI/dashboard-logistica-fretes)** — indicadores de logística documentados, dados fictícios.
 
-## Projetos em destaque
+## Python works para automação/logística/e-commerce
 
-- **[Aplicativo-AbbaLog](https://github.com/CaioScientistTI/Aplicativo-AbbaLog)** — site institucional e aplicativo operacional de controle e segurança para transportadora em Campinas/TIC: login por função, START/STOP com selfie e GPS, jornada e painel do gestor. Em validação interna; dados operacionais reais não são publicados.
-- **[dashboard-logistica-fretes](https://github.com/CaioScientistTI/dashboard-logistica-fretes)** — dashboard de logística com indicadores documentados e dados fictícios: entregas no prazo, custo por rota e fretes por cliente.
-- **[GeneShield](https://github.com/CaioScientistTI/GeneShield)** — protótipo anti-golpe brasileiro (Pix, WhatsApp, links, QR) e Lab genômico local com pseudonimização de metadados, integridade verificável e auditoria minimizada. Lab com 16 testes automatizados; toolkit FASTA com 11 testes. Não é antivírus, produto médico nem compliance pronto.
-- **[sensor-telemetry-analyzer](https://github.com/CaioScientistTI/sensor-telemetry-analyzer)** (Python) — telemetria industrial, anomalias por z-score e limites. 4 testes.
-- **[production-oee-tracker](https://github.com/CaioScientistTI/production-oee-tracker)** (C#/.NET 8) — OEE com autoteste.
-- **[embedded-thermal-controller](https://github.com/CaioScientistTI/embedded-thermal-controller)** (C11) — PID com anti-windup e planta térmica simulada.
-- **[can-frame-decoder](https://github.com/CaioScientistTI/can-frame-decoder)** (C++17) — frames CAN, sinais físicos e DTCs, CMake/CTest.
+- **[inventory-reservation-engine](https://github.com/CaioScientistTI/Python/tree/main/works/inventory-reservation-engine)** — reserva de estoque/item único com expiração e confirmação. 3 testes.
+- **[order-routing-simulator](https://github.com/CaioScientistTI/Python/tree/main/works/order-routing-simulator)** — roteirização simples, custo/km, margem e atraso. 2 testes.
+- **[spreadsheet-automation-toolkit](https://github.com/CaioScientistTI/Python/tree/main/works/spreadsheet-automation-toolkit)** — limpeza de CSV e resumo por grupo para BI. 2 testes.
+
+## Outros projetos
+
+- [sensor-telemetry-analyzer](https://github.com/CaioScientistTI/sensor-telemetry-analyzer) (Python)
+- [production-oee-tracker](https://github.com/CaioScientistTI/production-oee-tracker) (C#)
+- [embedded-thermal-controller](https://github.com/CaioScientistTI/embedded-thermal-controller) (C)
+- [can-frame-decoder](https://github.com/CaioScientistTI/can-frame-decoder) (C++)
 
 ## Como trabalho
 
-Problema primeiro, código depois. Testes automatizados, resultado verificável, sem métrica inflada. Protótipo é chamado de protótipo; limite conhecido é documentado. Automação acelera, revisão humana decide.
+Problema primeiro, código depois. Testes, resultado verificável, sem métrica inflada. Protótipo é chamado de protótipo; limite conhecido é documentado.
 
-## Stack
-
-**Power BI · DAX · Excel · Python · SQL básico · Power Automate · JavaScript · React/Next.js · Django · Azure · Vercel · Git/GitHub**
-
-Também: C, C++, C#, Kotlin e bioinformática em construção.
-
-## Contato
+**Power BI · Excel · Python · SQL básico · Power Automate · JavaScript · React/Next.js · Django · Azure · Vercel**
 
 [LinkedIn](https://www.linkedin.com/in/caio-andrade-ad%C3%A3o-farias-a09bb2288)
