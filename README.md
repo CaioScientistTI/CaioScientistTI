@@ -49,6 +49,20 @@ Cada risco identificado em revisão técnica virou código defensivo modular + t
 
 ---
 
+## Case 2 (IA Offline & AppSec) — [aegis-local-ai](https://github.com/CaioScientistTI/aegis-local-ai)
+
+[![CI — Aegis Local AI](https://github.com/CaioScientistTI/aegis-local-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/aegis-local-ai/actions/workflows/ci.yml)
+
+Plataforma individual de **Agentes de IA 100% offline (Ollama)**, **Banco de Dados RAG Híbrido local** (SQLite WAL + FTS5 BM25 + embeddings vetoriais com deduplicação SHA-256) e **Auditor AppSec defensivo P0/P1/P2** mapeado para OWASP Top 10/CWE com **exportação de laudo executivo em PDF** e acesso remoto seguro via **Tailscale VPN** (modo remoto fail-closed exigindo Bearer token).
+
+| Workspace Multi-Agentes + RAG Offline | Auditor AppSec P0/P1/P2 + Laudo PDF |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/CaioScientistTI/aegis-local-ai/main/docs/screenshots/aegis-workspace.png" alt="Workspace Multi-Agentes Aegis Local AI" width="380" /> | <img src="https://raw.githubusercontent.com/CaioScientistTI/aegis-local-ai/main/docs/screenshots/aegis-appsec-audit.png" alt="Auditor AppSec Aegis Local AI" width="380" /> |
+
+- **Guardrails verificados em CI:** allowlist obrigatória bloqueando Path Traversal (`../`) e diretórios sensíveis (`403` + `audit_logs`), redação automática de segredos nos laudos, zero `innerHTML` na UI e **auto-auditoria do próprio código com score 100/100** (`9/9 testes pytest` + GitHub Actions CI).
+
+---
+
 ## Como opero workflows com Agentes de IA (Human-in-the-Loop)
 
 ```text
