@@ -8,9 +8,9 @@ Estudante de Ciências Biológicas na Unicamp (ingresso pelo ENEM em março de 2
 
 ## Trabalhos recentes
 
+- **[Aplicativo-AbbaLog](https://github.com/CaioScientistTI/Aplicativo-AbbaLog)** — sistema full-stack em produção (**Next.js 16 + TypeScript + Django 5 / DRF + PostgreSQL**) para a Abba Log Transportes (Campinas/SP): site institucional com SEO técnico e cotação guiada em 5 etapas, Consent Mode v2 (LGPD), CRM de leads com conversão offline, aplicativo operacional **PWA instalável (Android e iOS)** com autenticação por PIN com hash, RBAC no backend, START/STOP com selfie, GPS ativo somente na jornada, fila offline idempotente, cálculo auditável de custo/km, motor de alertas e exportação CSV/PDF. Em implantação operacional; dados comerciais privados não ficam no repositório. **[Site em produção](https://aplicativo-abbalog.vercel.app)** · **[App Operacional (PWA)](https://aplicativo-abbalog.vercel.app/app)** · **[Código e arquitetura](https://github.com/CaioScientistTI/Aplicativo-AbbaLog)**
 - **Brechó Desapegos Acessíveis** — sistema web para peças únicas: vitrine, provador interativo, sacola/combo, frete por CEP, reserva com prazo e painel da dona. Em teste; pagamento/frete reais ainda em validação. Landing: https://muse.ai/s/brecho-desapegos-acessiveis-xjxu78xix0xnpxsjxz/cMJq2I_ii6DMBAECxIkD8hTGmyHz1h_sXKK8utgccdM · Sistema: https://muse.ai/s/brecho-desapegos-sistema-pxj78xjc1nxvxexl/26iXWSmE7r98-ujxhgnZll8BQmMqxUt_4O8zsmeh144
 - **Presença que Vende** — experiência interativa para pequenos comércios sem site: diagnóstico, jornada Google → Instagram → WhatsApp, oferta piloto e controle de prospects. https://muse.ai/s/presenca-que-vende-pequenos-negocios-xmxw7axpyxoxowki/mUsqOWIDFmEjyaImWjrFXNP9P9DHn-OzvFcr6vsEPCc
-- **[Aplicativo-AbbaLog](https://github.com/CaioScientistTI/Aplicativo-AbbaLog)** — site institucional e aplicativo operacional de controle e segurança para transportadora: login por função, START/STOP, GPS durante jornada e painel do gestor. Em validação interna; dados reais não publicados. Site: https://muse.ai/s/abba-log-transportes-xfn7axt71uxvxjd/Mj2ogziEY1BC3wt3Nu5-QzvLmiqQvcesuFQNTebE8LQ
 - **[GeneShield](https://github.com/CaioScientistTI/GeneShield)** — protótipo anti-golpe brasileiro (Pix, WhatsApp, links, QR) e Lab genômico local. Não é antivírus, produto médico nem compliance pronto.
 - **[dashboard-logistica-fretes](https://github.com/CaioScientistTI/dashboard-logistica-fretes)** — indicadores de logística documentados, dados fictícios.
 
@@ -31,6 +31,6 @@ Estudante de Ciências Biológicas na Unicamp (ingresso pelo ENEM em março de 2
 
 Problema primeiro, código depois. Testes, resultado verificável, sem métrica inflada. Protótipo é chamado de protótipo; limite conhecido é documentado.
 
-**Power BI · Excel · Python · SQL básico · Power Automate · JavaScript · React/Next.js · Django · Azure · Vercel**
+**Python · TypeScript · JavaScript · React/Next.js · Django / DRF · PostgreSQL · SQL · PWA · Power BI · Excel · Power Automate · Azure · Vercel**
 
 [LinkedIn](https://www.linkedin.com/in/caio-andrade-ad%C3%A3o-farias-a09bb2288)
