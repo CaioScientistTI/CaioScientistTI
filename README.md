@@ -1,113 +1,119 @@
 # Caio Farias
 
-**Full-Stack Developer · Automação & Engenharia com Agentes de IA · Dados & BI · Campinas, SP (Remoto / Híbrido)**
+**Full-Stack Engineer (Next.js · TypeScript · Python/Django) · AI Agents & AppSec · Data/BI & Scientific Computing · Campinas, SP (Remoto / Híbrido)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Caio%20Farias-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caio-andrade-ad%C3%A3o-farias-a09bb2288)
-[![Live Production](https://img.shields.io/badge/Produção-Abba%20Log%20Site-06264D?style=for-the-badge&logo=vercel&logoColor=FFD400)](https://aplicativo-abbalog.vercel.app)
-[![PWA Android & iOS](https://img.shields.io/badge/App%20PWA-Android%20%26%20iOS-FFD400?style=for-the-badge&logo=pwa&logoColor=06264D)](https://aplicativo-abbalog.vercel.app/app)
-[![CI Status](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/actions/workflows/ci.yml)
+[![Portfólio Interativo](https://img.shields.io/badge/Portfólio-Laboratório%20Vivo-0B131E?style=for-the-badge&logo=vercel&logoColor=FFD400)](https://portfolio-caio-theta.vercel.app)
+[![Produção Abba Log](https://img.shields.io/badge/Produção-Abba%20Log-06264D?style=for-the-badge&logo=vercel&logoColor=FFD400)](https://aplicativo-abbalog.vercel.app)
+[![E-mail](https://img.shields.io/badge/Contato-E--mail-1B6B52?style=for-the-badge&logo=gmail&logoColor=white)](mailto:caiofarias.analistadev@gmail.com)
 
-Analista de Dados na **Abba Log Transportes** desde janeiro de 2023 e construtor de **sistemas full-stack e automações com Agentes de IA em produção**. Uno vivência real de operação (fretes, custos, indicadores e atendimento) à engenharia moderna de software — usando agentes de IA para acelerar entrega, com **especificação clara, revisão técnica rigorosa, hardening de segurança/concorrência e testes automatizados**.
+Analista de Dados na **Abba Log Transportes** (desde jan/2023) e engenheiro de **sistemas full-stack em produção, agentes de IA offline, AppSec/LGPD e computação científica auditável**. Uno operação real de negócios (logística, custos, margens e UX em campo) com fundamentos sólidos de engenharia — dirigindo agentes de IA em fluxo **Human-in-the-Loop** com especificação estrita, revisão arquitetural, benchmarks e **134 testes automatizados** distribuídos entre os projetos abaixo.
 
-Estudante de **Ciências Biológicas na Unicamp** (ingresso via ENEM em março de 2024 · conclusão prevista no 2º semestre de 2028).
-
----
-
-## O que eu entrego para empresas
-
-- **Do problema de negócio ao produto no ar:** especificação, Design System, frontend (**Next.js / React / TypeScript**), API REST (**Python / Django / DRF**), banco **PostgreSQL** e publicação contínua (**Vercel + GitHub Actions**).
-- **Engenharia assistida por Agentes de IA com padrão de produção:** orquestração de agentes para scaffolding, refatoração modular, contratos de API e documentação viva — sempre sob **revisão humana crítica (Human-in-the-Loop)** para eliminar falhas de segurança, corrida de dados e regressões.
-- **Automação de fluxos e QA contínuo:** pipelines em **Python** para ETL/BI, suítes automatizadas (`Django TestCase`, `node:test`), validação E2E em produção com **Playwright**, lint rigoroso (`eslint` com 0 avisos) e CI automatizado.
-- **Dados que viram software e margem:** modelagem de KPIs operacionais (OTIF, custo/km, margem por rota), rastreamento conforme **LGPD** (GA4 + Google Consent Mode v2) e relatórios auditáveis em **CSV e PDF**.
+Graduando em **Ciências Biológicas na Unicamp** (ingresso via ENEM em mar/2024 · previsão 2º sem/2028).
 
 ---
 
-## Case Principal em Produção — [Aplicativo-AbbaLog](https://github.com/CaioScientistTI/Aplicativo-AbbaLog)
+## Vitrine de Engenharia (Resumo em 15 segundos para Recrutadores & Tech Leads)
 
-Plataforma full-stack construída do zero para uma transportadora real em Campinas/SP, publicada sob um único domínio HTTPS (**Vercel Services**): site comercial focado em conversão, aplicativo operacional **PWA instalável (Android & Apple iOS)**, painel restrito do gestor e API REST `/api/v1`.
+| Projeto | Domínio | Stack Principal | Prova Verificável & CI |
+| --- | --- | --- | --- |
+| **[Aplicativo-AbbaLog](https://github.com/CaioScientistTI/Aplicativo-AbbaLog)** | Full-Stack em Produção (Site SEO + PWA Offline + CRM/BI + Portal) | Next.js 16 · TypeScript · Django 5/DRF · PostgreSQL Neon | [![CI](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/actions/workflows/ci.yml) · **68 testes** (`48` Django + `20` TS) · [Ao vivo](https://aplicativo-abbalog.vercel.app) |
+| **[aegis-local-ai](https://github.com/CaioScientistTI/aegis-local-ai)** | Agentes de IA Offline + RAG Híbrido + Operador PC Voz + AppSec | Python 3.12 · FastAPI · SQLite FTS5/Vetores · Ollama | [![CI](https://github.com/CaioScientistTI/aegis-local-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/aegis-local-ai/actions/workflows/ci.yml) · **12 testes** · Auto-auditoria **100/100** |
+| **[mesa-viva](https://github.com/CaioScientistTI/mesa-viva)** | Biologia de Sistemas Auditável & Bioinformática (`scRNA-seq`) | Python 3.12 · SciPy ODE · Validação Externa Cega · Web | [![CI](https://github.com/CaioScientistTI/mesa-viva/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/mesa-viva/actions/workflows/ci.yml) · **24 testes** · **154.616 células reais** |
+| **[idempotent-offline-sync](https://github.com/CaioScientistTI/idempotent-offline-sync)** | Biblioteca de Sistemas Distribuídos / PWA Offline-First | TypeScript Strict · IndexedDB · Mutex · Zero Deps | **11 testes** (`node:test`) · `13,76 ms` / 1.000 mutações (`O(1)`) |
+| **[lgpd-pii-guard](https://github.com/CaioScientistTI/lgpd-pii-guard)** | SDK & CLI de Privacidade LGPD, CSV Guard & LLM Guardrails | Python 3.11+ · ASGI · `logging.Filter` · Zero Deps | **14 testes** (`unittest`) · Self-scan `0 findings` |
+| **[dashboard-logistica-fretes](https://github.com/CaioScientistTI/dashboard-logistica-fretes)** | BI, KPIs Logísticos & Pipeline Analítico Auditável | Python (`Decimal`) · Looker Studio · CSV Schema Guard | **5 testes** (`unittest`) · Dataset de 420 entregas |
 
-| Site Institucional SEO + Cotação Guiada (5 etapas) | Frota Real (`/frota`) | App Operacional PWA (Android & iOS) |
+---
+
+## Case 1 (Produção Real) — [Aplicativo-AbbaLog](https://github.com/CaioScientistTI/Aplicativo-AbbaLog)
+
+Plataforma full-stack construída do zero para uma transportadora real no TIC Campinas/SP, publicada sob domínio HTTPS único (**Vercel Services + Neon Postgres**): site SEO com **cotação guiada em 3 etapas**, aplicativo operacional **PWA offline-first (Android & iOS)**, **Portal do Cliente (`/rastreio/[codigo]`)**, painel restrito do gestor e API REST `/api/v1`.
+
+| Site Institucional SEO + Cotação (3 etapas) | Frota Real (`/frota`) | App Operacional PWA (Android & iOS) |
 | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/CaioScientistTI/Aplicativo-AbbaLog/main/docs/screenshots/site-home-desktop.png" alt="Site Institucional S1 da Abba Log" width="320" /> | <img src="https://raw.githubusercontent.com/CaioScientistTI/Aplicativo-AbbaLog/main/docs/screenshots/site-frota-desktop.png" alt="Frota Real da Abba Log" width="320" /> | <img src="https://raw.githubusercontent.com/CaioScientistTI/Aplicativo-AbbaLog/main/docs/screenshots/app-pwa-mobile.png" alt="App Operacional PWA A2 em iPhone" width="150" /> |
+| <img src="https://raw.githubusercontent.com/CaioScientistTI/Aplicativo-AbbaLog/main/docs/screenshots/site-home-desktop.png" alt="Site Institucional S1 da Abba Log" width="300" /> | <img src="https://raw.githubusercontent.com/CaioScientistTI/Aplicativo-AbbaLog/main/docs/screenshots/site-frota-desktop.png" alt="Frota Real da Abba Log" width="300" /> | <img src="https://raw.githubusercontent.com/CaioScientistTI/Aplicativo-AbbaLog/main/docs/screenshots/app-pwa-mobile.png" alt="App Operacional PWA A2 em iPhone" width="145" /> |
 
-**Acesse em produção:** **[Site Oficial](https://aplicativo-abbalog.vercel.app)** · **[App Operacional PWA](https://aplicativo-abbalog.vercel.app/app)** · **[Painel do Gestor](https://aplicativo-abbalog.vercel.app/app/gestor)** · **[API Healthcheck](https://aplicativo-abbalog.vercel.app/api/v1/health/)** · **[Contrato da API](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/api/API_CONTRACT.md)** · **[Pipeline CI](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/actions/workflows/ci.yml)**
+**Acesse em produção:** **[Site Oficial](https://aplicativo-abbalog.vercel.app)** · **[App PWA](https://aplicativo-abbalog.vercel.app/app)** · **[Painel do Gestor](https://aplicativo-abbalog.vercel.app/app/gestor)** · **[Portal do Cliente](https://aplicativo-abbalog.vercel.app/rastreio/abbalog)** · **[API Health](https://aplicativo-abbalog.vercel.app/api/v1/health/)** · **[Contrato API](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/api/API_CONTRACT.md)**
 
-### Prova técnica: auditoria e hardening (P0 / P1 / P2)
+### Engenharia defensiva verificável em CI (`48` testes Django + `20` testes TypeScript)
 
-Cada risco identificado em revisão técnica virou código defensivo modular + teste automatizado verificável no repositório:
-
-| Desafio real de produção | Solução de engenharia implementada | Código & prova verificável |
+| Desafio real de produção | Solução implementada | Código & prova |
 | --- | --- | --- |
-| **Escalação de privilégio e PIN curto** | Cadastro público bloqueia `GESTOR` (`403`); primeiro gestor só é provisionado via código secreto de uso único (`GESTOR_BOOTSTRAP_CODE`) com lock singleton atômico; PIN com hash PBKDF2, sessões Bearer SHA-256 com TTL (`401 WWW-Authenticate`), rate limiting em banco por conta + origem (IP+UA) com `429 Retry-After` e revogação global de sessões. | [`auth_security.py`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/api/core/services/auth_security.py) · [`test_security_and_auth.py`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/api/core/tests/test_security_and_auth.py) |
-| **Operação em campo sem 4G (Offline-First)** | PWA instalável (Android & iPhone) com **fila persistente em IndexedDB**, persistência incremental de `localTripRef → serverTripId` após cada etapa, mutex contra flushes concorrentes, recuperação após fechar/reabrir o app e status claros na UI (`Salvo localmente`, `Aguardando envio`, `Sincronizando`, `Sincronizado`, `Falhou`). | [`offline-queue.ts`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/web/src/lib/offline-queue.ts) · [`offline-queue.test.ts`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/web/tests/offline-queue.test.ts) |
-| **Concorrência e idempotência de viagens** | `transaction.atomic()` + `select_for_update()` em início, GPS, fotos e encerramento; bloqueio de duplo início (`409`); encerramento idempotente por `stop_sync_id` (`200` no reenvio sem duplicar registros; `409` em encerramento repetido). | [`trips.py`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/api/core/services/trips.py) · [`test_trips_integrity.py`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/api/core/tests/test_trips_integrity.py) |
-| **Auditoria financeira e GPS ruidoso** | Congelamento da tarifa R$/km e fator regional no início da viagem (`rates_locked_at`) preservando histórico; filtro Haversine contra pontos `mock`, baixa precisão (`>150m`) e saltos impossíveis; ajuste manual auditado para cima ou para baixo; exportação CSV e PDF (ReportLab). | [`trips.py`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/api/core/services/trips.py) · [`reports.py`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/api/core/services/reports.py) |
-| **Privacidade de fotos (LGPD)** | Validação de MIME, tamanho máximo e **magic bytes** reais (JPEG/PNG/WebP); armazenamento privado fora do banco (PostgreSQL guarda apenas chave, tamanho e SHA-256) com entrega autenticada isolada por dono/gestor. | [`photos.py`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/api/core/services/photos.py) |
-| **SEO técnico, CRM anti-spam e LGPD** | `sitemap.xml`, `robots.txt`, JSON-LD, Google Consent Mode v2 Basic (`denied` por padrão), proteção anti-spam/deduplicação em janela de 2 min e conversão offline `lead_qualified` com telefone em SHA-256. | [`test_crm_and_reports.py`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/api/core/tests/test_crm_and_reports.py) · [`AnalyticsAndConsent.tsx`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/web/src/components/AnalyticsAndConsent.tsx) |
-
-> *Transparência:* dados comerciais privados (placas, tarifas reais e chaves) não ficam no código-fonte. Limites conhecidos — como restrição de GPS em segundo plano com tela bloqueada em PWA — são documentados abertamente.
+| **RBAC, PIN curto & escalação de privilégio** | Cadastro público bloqueia `GESTOR` (`403`); bootstrap único via `GESTOR_BOOTSTRAP_CODE` com lock atômico; PIN PBKDF2, Bearer SHA-256 com TTL, rate limit progressivo (`429 Retry-After`), modal seguro de reset de PIN, logout revogando sessão e anonimização com `secrets.token_hex`. | [`auth_security.py`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/api/core/services/auth_security.py) · [`test_security_and_auth.py`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/api/core/tests/test_security_and_auth.py) |
+| **Operação sem 4G (PWA Offline-First)** | Fila persistente em **IndexedDB** cobrindo viagem, GPS, foto, **despesas/pedágio em 3 toques** e **canhoto digital com assinatura**, vínculo durável `localTripRef → serverTripId`, mutex contra duplo envio e recuperação após reabrir o app. | [`offline-queue.ts`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/web/src/lib/offline-queue.ts) · [`offline-queue.test.ts`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/web/tests/offline-queue.test.ts) |
+| **Concorrência, margem & BI auditável** | `transaction.atomic()` + `select_for_update()`, `stop_sync_id` idempotente, congelamento de tarifa (`rates_locked_at`), filtro Haversine contra ruído GPS, motorista sem acesso a receita/margem e exportação **Power BI (XLSX), CSV e PDF** com proteção contra formula injection. | [`trips.py`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/api/core/services/trips.py) · [`test_trips_integrity.py`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/api/core/tests/test_trips_integrity.py) |
+| **LGPD & performance em celular de entrada** | Telefone de lead mascarado no servidor com revelação auditada em `AuditLog`, `Cache-Control: no-store` em leads, Google Consent Mode v2, carregamento sob demanda no Painel do Gestor (**13 → 4 requests** na abertura) e guarda automatizada de tokens de marca. | [`GestorDashboard.tsx`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/web/src/components/app/GestorDashboard.tsx) · [`test_pii_masking_and_lineage.py`](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/blob/main/api/core/tests/test_pii_masking_and_lineage.py) |
 
 ---
 
-## Case 2 (IA Offline & AppSec) — [aegis-local-ai](https://github.com/CaioScientistTI/aegis-local-ai)
+## Case 2 (IA Offline, Voz & AppSec) — [aegis-local-ai](https://github.com/CaioScientistTI/aegis-local-ai)
 
 [![CI — Aegis Local AI](https://github.com/CaioScientistTI/aegis-local-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/aegis-local-ai/actions/workflows/ci.yml)
 
-Plataforma individual de **Agentes de IA 100% offline (Ollama)**, **Banco de Dados RAG Híbrido local** (SQLite WAL + FTS5 BM25 + embeddings vetoriais com deduplicação SHA-256) e **Auditor AppSec defensivo P0/P1/P2** mapeado para OWASP Top 10/CWE com **exportação de laudo executivo em PDF** e acesso remoto seguro via **Tailscale VPN** (modo remoto fail-closed exigindo Bearer token).
+Plataforma individual de **Agentes de IA 100% offline (Ollama)**, **RAG Híbrido local** (SQLite WAL + FTS5 BM25 + embeddings vetoriais com deduplicação SHA-256), **Operador PC Seguro por Voz (PT-BR) & Notas Mate Masie** (zero `shell=True`, allowlist estrita) e **Auditor AppSec P0/P1/P2** mapeado para OWASP Top 10/CWE com laudo executivo em **PDF**, acesso remoto fail-closed via **Tailscale VPN** e identidade autoral **Soberania Obscura (Afro-Tech & Adinkra)**.
 
-| Workspace Multi-Agentes + RAG Offline | Auditor AppSec P0/P1/P2 + Laudo PDF |
-| :---: | :---: |
-| <img src="https://raw.githubusercontent.com/CaioScientistTI/aegis-local-ai/main/docs/screenshots/aegis-workspace.png" alt="Workspace Multi-Agentes Aegis Local AI" width="380" /> | <img src="https://raw.githubusercontent.com/CaioScientistTI/aegis-local-ai/main/docs/screenshots/aegis-appsec-audit.png" alt="Auditor AppSec Aegis Local AI" width="380" /> |
+| Workspace Multi-Agentes + Voz | Operador PC & Notas Mate Masie | Auditor AppSec P0/P1/P2 + PDF |
+| :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/CaioScientistTI/aegis-local-ai/main/docs/screenshots/aegis-workspace.png" alt="Workspace Multi-Agentes Aegis Local AI" width="260" /> | <img src="https://raw.githubusercontent.com/CaioScientistTI/aegis-local-ai/main/docs/screenshots/aegis-pc-operator.png" alt="Operador PC Seguro Aegis Local AI" width="260" /> | <img src="https://raw.githubusercontent.com/CaioScientistTI/aegis-local-ai/main/docs/screenshots/aegis-appsec-audit.png" alt="Auditor AppSec Aegis Local AI" width="260" /> |
 
-- **Guardrails verificados em CI:** allowlist obrigatória bloqueando Path Traversal (`../`) e diretórios sensíveis (`403` + `audit_logs`), redação automática de segredos nos laudos, zero `innerHTML` na UI e **auto-auditoria do próprio código com score 100/100** (`9/9 testes pytest` + GitHub Actions CI).
+- **Guardrails verificados em CI (`12/12` pytest):** bloqueio de Path Traversal (`../`) e diretórios sensíveis (`403` + `audit_logs`), redação automática de segredos nos laudos, zero `innerHTML` na UI e **auto-auditoria do próprio código com score 100/100 (0 P0, 0 P1)**.
+
+---
+
+## Case 3 (Computação Científica Auditável) — [mesa-viva](https://github.com/CaioScientistTI/mesa-viva)
+
+[![Mesa Viva Scientific CI](https://github.com/CaioScientistTI/mesa-viva/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/mesa-viva/actions/workflows/ci.yml)
+
+Plataforma computacional de biologia de sistemas para modelagem multiescalar e predição de regeneração muscular esquelética calibrada em **154.616 células reais de scRNA-seq** (McKellar 2021 + De Micheli 2020), com rastreabilidade `SHA-256`, **5 níveis epistemológicos explícitos** e **validação externa cega (zero leakage)** (`24/24` testes pytest em CI).
+
+- **Auditoria forense de código científico publicado (*PLOS Comput Biol* 2025):** identificou e corrigiu 2 bugs silenciosos em `S1_Code.py` (descarte de 59 células `'Mo/M Monocytes'` e colisão de chaves `D0_FACS_01`/`02` que fazia o simplex somar `0.750` em vez de `1.000`), além de restaurar homeostase exata (`drift = 0,0`) na ODE de 12 estados.
+- **Resultado cego fora da amostra:** no novo compartimento estromal/vascular (`FAP_stem`, `FAP_remod`, `EC`), atinge **Spearman ρ = `0.9500`** e **NMAE = `0.2908`** vs. `0.3768` da interpolação empírica.
+
+---
+
+## Bibliotecas & Micro-Sistemas de Engenharia (Padrão Big Tech / Startups)
+
+Projetos focados, sem dependências externas em runtime, extraídos de problemas reais de produção com seção de **Decisões Técnicas & Trade-offs**:
+
+- **[idempotent-offline-sync](https://github.com/CaioScientistTI/idempotent-offline-sync)** *(TypeScript Strict · 0 deps · 11 testes `node:test`)* — Motor de fila offline-first idempotente (`IndexedDbStorageAdapter` + `MemoryStorageAdapter`) com resolução durável `localRef → serverId`, mutex assíncrono anti-duplicação, isolamento de falhas `409` por raiz, backoff exponencial com `Retry-After` e benchmark reproduzível (otimização de enqueue `O(N²) → O(1)`: `2.684 ms → 13,76 ms` em 1.000 mutações encadeadas).
+- **[lgpd-pii-guard](https://github.com/CaioScientistTI/lgpd-pii-guard)** *(Python 3.11+ · 0 deps · 14 testes `unittest` + CLI)* — SDK & CLI para conformidade LGPD: validação matemática mod-11 de CPF/CNPJ (zero falso positivo em números de NF), mascaramento de telefone/e-mail/JWT/chaves/`gclid`, redação de nomes com acento/hífen, sanitizador recursivo de `AuditLog`, defesa contra OWASP CSV Formula Injection, guardrails de prompt LLM, `PiiSafeLogFilter` e middleware ASGI `Cache-Control: no-store`.
 
 ---
 
 ## Como opero workflows com Agentes de IA (Human-in-the-Loop)
 
 ```text
-[1. Especificação]  ──▶  [2. Construção com Agentes]  ──▶  [3. Auditoria P0/P1/P2]  ──▶  [4. Verificação & CI]
- Domínio, Design          Monorepo modular (`views/`,       Segurança, concorrência,      15 testes Django + 3 testes
- Tokens e contrato        `services/`, App Router,          offline IndexedDB, LGPD e     IndexedDB, ESLint 0 avisos,
- `/api/v1` antes          migrations e docs vivas)          validação estrita de inputs   tsc, Playwright E2E e CI
+[1. Especificação]  ──▶  [2. Construção Modular]  ──▶  [3. Auditoria P0/P1/P2]  ──▶  [4. Benchmarks & CI]
+ Domínio, contratos       Next.js App Router,           Segurança, LGPD, race        134 testes automatizados,
+ `/api/v1`, schemas       Django services/views,        conditions, offline          ESLint 0 avisos, tsc strict,
+ e critérios de aceite    SDKs zero-dependency          IndexedDB e trade-offs       Playwright E2E e GitHub Actions
 ```
-
-Esse método reduz drasticamente o tempo de entrega sem abrir mão de **código legível, modular, seguro e auditável** — exatamente o que empresas precisam ao adotar IA em engenharia de software.
 
 ---
 
-## Outros Projetos de Software, Dados e Automação
+## Outros Projetos de Dados, Automação & Baixo Nível
 
-### Dados, BI & Automação em Python
-- **[dashboard-logistica-fretes](https://github.com/CaioScientistTI/dashboard-logistica-fretes)** — modelagem de indicadores logísticos no **Looker Studio** + script Python auditável com testes automatizados sobre dataset fictício de 420 entregas (OTIF, custo/km, margem por rota e ranking de clientes).
-- **[inventory-reservation-engine](https://github.com/CaioScientistTI/Python/tree/main/works/inventory-reservation-engine)** — motor em Python para reserva de estoque/item único com expiração e confirmação (`3 testes`).
-- **[order-routing-simulator](https://github.com/CaioScientistTI/Python/tree/main/works/order-routing-simulator)** — simulador em Python de roteirização, custo/km, margem e atraso (`2 testes`).
-- **[spreadsheet-automation-toolkit](https://github.com/CaioScientistTI/Python/tree/main/works/spreadsheet-automation-toolkit)** — automação em Python de limpeza de CSV e agregação por grupo para BI (`2 testes`).
-
-### Sistemas Web & Protótipos
-- **Brechó Desapegos Acessíveis** — sistema web para peças únicas: vitrine, provador interativo, sacola/combo, frete por CEP, reserva com prazo e painel da dona. *Em teste; pagamento/frete reais em validação.* [Landing](https://muse.ai/s/brecho-desapegos-acessiveis-xjxu78xix0xnpxsjxz/cMJq2I_ii6DMBAECxIkD8hTGmyHz1h_sXKK8utgccdM) · [Sistema](https://muse.ai/s/brecho-desapegos-sistema-pxj78xjc1nxvxexl/26iXWSmE7r98-ujxhgnZll8BQmMqxUt_4O8zsmeh144)
-- **Presença que Vende** — experiência interativa para pequenos comércios sem site: diagnóstico, jornada Google → Instagram → WhatsApp, oferta piloto e controle de prospects. [Demonstração](https://muse.ai/s/presenca-que-vende-pequenos-negocios-xmxw7axpyxoxowki/mUsqOWIDFmEjyaImWjrFXNP9P9DHn-OzvFcr6vsEPCc)
-- **[GeneShield](https://github.com/CaioScientistTI/GeneShield)** — protótipo anti-golpe brasileiro (Pix, WhatsApp, links, QR) e laboratório genômico local. *Protótipo educacional; não é antivírus nem produto médico.*
-
-### Telemetria & Sistemas em Baixo Nível
-- **[sensor-telemetry-analyzer](https://github.com/CaioScientistTI/sensor-telemetry-analyzer)** (`Python`) · **[production-oee-tracker](https://github.com/CaioScientistTI/production-oee-tracker)** (`C#`) · **[embedded-thermal-controller](https://github.com/CaioScientistTI/embedded-thermal-controller)** (`C`) · **[can-frame-decoder](https://github.com/CaioScientistTI/can-frame-decoder)** (`C++`)
+- **[portfolio-caio](https://github.com/CaioScientistTI/portfolio-caio)** ([ao vivo](https://portfolio-caio-theta.vercel.app)) — portfólio interativo *Laboratório Vivo* zero-build (HTML/CSS/JS) com arquitetura clicável da Abba Log e bancada de análise de DNA no navegador.
+- **[dashboard-logistica-fretes](https://github.com/CaioScientistTI/dashboard-logistica-fretes)** — BI no Looker Studio + pipeline Python (`Decimal`, validação de schema CSV, quebras por rota/cliente/veículo/carga, CLI `--json` e `5 testes`).
+- **Automação em Python ([`CaioScientistTI/Python`](https://github.com/CaioScientistTI/Python)):** [`inventory-reservation-engine`](https://github.com/CaioScientistTI/Python/tree/main/works/inventory-reservation-engine) · [`order-routing-simulator`](https://github.com/CaioScientistTI/Python/tree/main/works/order-routing-simulator) · [`spreadsheet-automation-toolkit`](https://github.com/CaioScientistTI/Python/tree/main/works/spreadsheet-automation-toolkit).
+- **Protótipos Web & Segurança:** **[GeneShield](https://github.com/CaioScientistTI/GeneShield)** *(protótipo educacional anti-golpe BR e laboratório genômico local)* · **Brechó Desapegos Acessíveis** ([Landing](https://muse.ai/s/brecho-desapegos-acessiveis-xjxu78xix0xnpxsjxz/cMJq2I_ii6DMBAECxIkD8hTGmyHz1h_sXKK8utgccdM) · [Sistema](https://muse.ai/s/brecho-desapegos-sistema-pxj78xjc1nxvxexl/26iXWSmE7r98-ujxhgnZll8BQmMqxUt_4O8zsmeh144)) · **Presença que Vende** ([Demo](https://muse.ai/s/presenca-que-vende-pequenos-negocios-xmxw7axpyxoxowki/mUsqOWIDFmEjyaImWjrFXNP9P9DHn-OzvFcr6vsEPCc)).
+- **Telemetria & Sistemas em Baixo Nível:** **[sensor-telemetry-analyzer](https://github.com/CaioScientistTI/sensor-telemetry-analyzer)** (`Python`) · **[production-oee-tracker](https://github.com/CaioScientistTI/production-oee-tracker)** (`C#`) · **[embedded-thermal-controller](https://github.com/CaioScientistTI/embedded-thermal-controller)** (`C`) · **[can-frame-decoder](https://github.com/CaioScientistTI/can-frame-decoder)** (`C++`).
 
 ---
 
 ## Stack Técnica
 
-| Camada | Tecnologias e práticas |
+| Camada | Tecnologias e práticas verificadas em código |
 | --- | --- |
-| **Frontend & PWA** | TypeScript · JavaScript · React 19 · Next.js 16 (App Router) · HTML5/CSS3 · Design Tokens · IndexedDB · Service Workers · PWA (Android & iOS) |
-| **Backend & Banco** | Python · Django 5 · Django REST Framework · PostgreSQL (Neon) · SQL · RBAC · Transações & Idempotência · ReportLab (PDF) |
-| **Automação, IA & QA** | Engenharia com Agentes de IA (Human-in-the-Loop) · Code Review & Hardening P0/P1/P2 · Playwright (E2E) · Django TestCase · `node:test` · ESLint · GitHub Actions CI · Power Automate |
-| **Dados, BI & Cloud** | Power BI · Looker Studio · Excel Avançado · GA4 & Consent Mode v2 (LGPD) · Vercel (Services) · Azure · Git & GitHub |
-| **Outras linguagens** | C# · C · C++ *(projetos de telemetria, OEE e protocolos)* |
+| **Frontend & PWA** | TypeScript (strict) · JavaScript · React 19 · Next.js 16 (App Router) · CSS Design Tokens · Leaflet/OSM · IndexedDB · Service Workers · PWA (Android & iOS) |
+| **Backend & Banco** | Python 3.12 · Django 5 · DRF · FastAPI · PostgreSQL (Neon) · SQLite WAL + FTS5 · RBAC · Transações & Idempotência · ASGI/WSGI · ReportLab (PDF) · OpenPyXL |
+| **IA, AppSec & LGPD** | Agentes de IA Offline (Ollama) · RAG Híbrido · Guardrails de Prompt & PII (LGPD/OWASP) · Auditoria P0/P1/P2 · Tailscale VPN · Google Consent Mode v2 |
+| **QA, Dados & Cloud** | GitHub Actions CI · Django TestCase · `pytest` · `unittest` · `node:test` · Playwright E2E · ESLint · Power BI · Looker Studio · Vercel Services · Git |
+| **Sistemas & Ciência** | SciPy/NumPy ODE · Bioinformática (`scRNA-seq`) · C · C++ · C# |
 
 ---
 
-## Princípios de trabalho
+> **Princípio de trabalho:** problema primeiro, código depois — testes automatizados, limites conhecidos documentados e zero métrica inventada.
 
-> **Problema primeiro, código depois.** Testes, resultado verificável, sem métrica inflada. Protótipo é chamado de protótipo; limite conhecido é documentado.
-
-📫 **Aberto a oportunidades (CLT, PJ ou projetos):** Desenvolvedor Full-Stack · Automação & Agentes de IA · Engenharia de Dados/BI · **Campinas/SP e Remoto** → **[Fale comigo no LinkedIn](https://www.linkedin.com/in/caio-andrade-ad%C3%A3o-farias-a09bb2288)**
+📫 **Aberto a oportunidades (CLT, PJ ou projetos internacionais/remotos):** Full-Stack Engineer · AI/Automation Engineer · Backend/AppSec/LGPD · Data/BI → **[LinkedIn](https://www.linkedin.com/in/caio-andrade-ad%C3%A3o-farias-a09bb2288)** · **[caiofarias.analistadev@gmail.com](mailto:caiofarias.analistadev@gmail.com)**
