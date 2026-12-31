@@ -7,7 +7,7 @@
 [![Produção Abba Log](https://img.shields.io/badge/Produção-Abba%20Log-06264D?style=for-the-badge&logo=vercel&logoColor=FFD400)](https://aplicativo-abbalog.vercel.app)
 [![E-mail](https://img.shields.io/badge/Contato-E--mail-1B6B52?style=for-the-badge&logo=gmail&logoColor=white)](mailto:caiofarias.analistadev@gmail.com)
 
-Analista de Dados na **Abba Log Transportes** (desde jan/2023) e engenheiro de **sistemas full-stack em produção, agentes de IA offline, AppSec/LGPD e computação científica auditável**. Uno operação real de negócios (logística, custos, margens e UX em campo) com fundamentos sólidos de engenharia — dirigindo agentes de IA em fluxo **Human-in-the-Loop** com especificação estrita, revisão arquitetural, benchmarks e **134 testes automatizados** distribuídos entre os projetos abaixo.
+Analista de Dados na **Abba Log Transportes** (desde jan/2023) e engenheiro de **sistemas full-stack em produção, agentes de IA offline, AppSec/LGPD e computação científica auditável**. Uno operação real de negócios (logística, custos, margens e UX em campo) com fundamentos sólidos de engenharia — dirigindo agentes de IA em fluxo **Human-in-the-Loop** com especificação estrita, revisão arquitetural, benchmarks e **145 testes automatizados** distribuídos entre os projetos abaixo.
 
 Graduando em **Ciências Biológicas na Unicamp** (ingresso via ENEM em mar/2024 · previsão 2º sem/2028).
 
@@ -20,6 +20,7 @@ Graduando em **Ciências Biológicas na Unicamp** (ingresso via ENEM em mar/2024
 | **[Aplicativo-AbbaLog](https://github.com/CaioScientistTI/Aplicativo-AbbaLog)** | Full-Stack em Produção (Site SEO + PWA Offline + CRM/BI + Portal) | Next.js 16 · TypeScript · Django 5/DRF · PostgreSQL Neon | [![CI](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/actions/workflows/ci.yml) · **68 testes** (`48` Django + `20` TS) · [Ao vivo](https://aplicativo-abbalog.vercel.app) |
 | **[aegis-local-ai](https://github.com/CaioScientistTI/aegis-local-ai)** | Agentes de IA Offline + RAG Híbrido + Operador PC Voz + AppSec | Python 3.12 · FastAPI · SQLite FTS5/Vetores · Ollama | [![CI](https://github.com/CaioScientistTI/aegis-local-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/aegis-local-ai/actions/workflows/ci.yml) · **12 testes** · Auto-auditoria **100/100** |
 | **[mesa-viva](https://github.com/CaioScientistTI/mesa-viva)** | Biologia de Sistemas Auditável & Bioinformática (`scRNA-seq`) | Python 3.12 · SciPy ODE · Validação Externa Cega · Web | [![CI](https://github.com/CaioScientistTI/mesa-viva/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/mesa-viva/actions/workflows/ci.yml) · **24 testes** · **154.616 células reais** |
+| **[abbalog-data-lakehouse](https://github.com/CaioScientistTI/abbalog-data-lakehouse)** | Engenharia de Dados · Lakehouse Medallion *(arquitetura de referência / benchmark sintético)* | Python 3.12 · DuckDB · Parquet ZSTD · MinIO/S3 · Airflow | [![CI](https://github.com/CaioScientistTI/abbalog-data-lakehouse/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/abbalog-data-lakehouse/actions/workflows/ci.yml) · **11 testes** · `−93,79%` disco · `36,71×` SQL (62.062 reg. sintéticos) · `0 findings` LGPD |
 | **[idempotent-offline-sync](https://github.com/CaioScientistTI/idempotent-offline-sync)** | Biblioteca de Sistemas Distribuídos / PWA Offline-First | TypeScript Strict · IndexedDB · Mutex · Zero Deps | [![CI](https://github.com/CaioScientistTI/idempotent-offline-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/idempotent-offline-sync/actions/workflows/ci.yml) · **11 testes** · `13,76 ms` / 1.000 mutações (`O(1)`) |
 | **[lgpd-pii-guard](https://github.com/CaioScientistTI/lgpd-pii-guard)** | SDK & CLI de Privacidade LGPD, CSV Guard & LLM Guardrails | Python 3.11+ · ASGI · `logging.Filter` · Zero Deps | [![CI](https://github.com/CaioScientistTI/lgpd-pii-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/lgpd-pii-guard/actions/workflows/ci.yml) · **14 testes** · Self-scan `0 findings` |
 | **[dashboard-logistica-fretes](https://github.com/CaioScientistTI/dashboard-logistica-fretes)** | BI, KPIs Logísticos & Pipeline Analítico Auditável | Python (`Decimal`) · Looker Studio · CSV Schema Guard | [![CI](https://github.com/CaioScientistTI/dashboard-logistica-fretes/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/dashboard-logistica-fretes/actions/workflows/ci.yml) · **5 testes** · Dataset de 420 entregas |
@@ -85,7 +86,7 @@ Projetos focados, sem dependências externas em runtime, extraídos de problemas
 
 ```text
 [1. Especificação]  ──▶  [2. Construção Modular]  ──▶  [3. Auditoria P0/P1/P2]  ──▶  [4. Benchmarks & CI]
- Domínio, contratos       Next.js App Router,           Segurança, LGPD, race        134 testes automatizados,
+ Domínio, contratos       Next.js App Router,           Segurança, LGPD, race        145 testes automatizados,
  `/api/v1`, schemas       Django services/views,        conditions, offline          ESLint 0 avisos, tsc strict,
  e critérios de aceite    SDKs zero-dependency          IndexedDB e trade-offs       Playwright E2E e GitHub Actions
 ```
@@ -94,6 +95,7 @@ Projetos focados, sem dependências externas em runtime, extraídos de problemas
 
 ## Outros Projetos de Dados, Automação & Baixo Nível
 
+- **[abbalog-data-lakehouse](https://github.com/CaioScientistTI/abbalog-data-lakehouse)** *(Arquitetura de referência / laboratório de Engenharia de Dados — ainda não conectada à produção da Abba Log)* — Pipeline Medallion (`raw → quarantine → clean → gold`) modelado 1:1 sobre o schema do `Aplicativo-AbbaLog` com **DuckDB**, **Parquet ZSTD**, abstração **S3/MinIO**, quarentena de qualidade, deduplicação idempotente por `client_sync_id`, DAG de referência em Apache Airflow e gate bloqueante LGPD integrado ao `lgpd-pii-guard` (`0 findings`, `11/11` testes `pytest`). Em benchmark sintético reproduzível com **62.062 registros** (`15.004` viagens + `47.058` despesas fictícias): **−93,79%** de armazenamento (`28,18 MB → 1,75 MB`) e consulta agregada **36,71×** mais rápida (`270,94 ms → 7,38 ms`).
 - **[portfolio-caio](https://github.com/CaioScientistTI/portfolio-caio)** ([ao vivo](https://portfolio-caio-theta.vercel.app)) — portfólio interativo *Laboratório Vivo* zero-build (HTML/CSS/JS) com arquitetura clicável da Abba Log e bancada de análise de DNA no navegador.
 - **[dashboard-logistica-fretes](https://github.com/CaioScientistTI/dashboard-logistica-fretes)** — BI no Looker Studio + pipeline Python (`Decimal`, validação de schema CSV, quebras por rota/cliente/veículo/carga, CLI `--json` e `5 testes`).
 - **Automação em Python ([`CaioScientistTI/Python`](https://github.com/CaioScientistTI/Python)):** [`inventory-reservation-engine`](https://github.com/CaioScientistTI/Python/tree/main/works/inventory-reservation-engine) · [`order-routing-simulator`](https://github.com/CaioScientistTI/Python/tree/main/works/order-routing-simulator) · [`spreadsheet-automation-toolkit`](https://github.com/CaioScientistTI/Python/tree/main/works/spreadsheet-automation-toolkit).
@@ -109,7 +111,7 @@ Projetos focados, sem dependências externas em runtime, extraídos de problemas
 | **Frontend & PWA** | TypeScript (strict) · JavaScript · React 19 · Next.js 16 (App Router) · CSS Design Tokens · Leaflet/OSM · IndexedDB · Service Workers · PWA (Android & iOS) |
 | **Backend & Banco** | Python 3.12 · Django 5 · DRF · FastAPI · PostgreSQL (Neon) · SQLite WAL + FTS5 · RBAC · Transações & Idempotência · ASGI/WSGI · ReportLab (PDF) · OpenPyXL |
 | **IA, AppSec & LGPD** | Agentes de IA Offline (Ollama) · RAG Híbrido · Guardrails de Prompt & PII (LGPD/OWASP) · Auditoria P0/P1/P2 · Tailscale VPN · Google Consent Mode v2 |
-| **QA, Dados & Cloud** | GitHub Actions CI · Django TestCase · `pytest` · `unittest` · `node:test` · Playwright E2E · ESLint · Power BI · Looker Studio · Vercel Services · Git |
+| **QA, Dados & Cloud** | GitHub Actions CI · Django TestCase · `pytest` · `unittest` · `node:test` · Playwright E2E · ESLint · DuckDB · Parquet · MinIO/S3 · Apache Airflow (DAG) · Power BI · Looker Studio · Vercel Services · Git |
 | **Sistemas & Ciência** | SciPy/NumPy ODE · Bioinformática (`scRNA-seq`) · C · C++ · C# |
 
 ---
