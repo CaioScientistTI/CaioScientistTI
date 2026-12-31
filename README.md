@@ -7,7 +7,7 @@
 [![Produção Abba Log](https://img.shields.io/badge/Produção-Abba%20Log-06264D?style=for-the-badge&logo=vercel&logoColor=FFD400)](https://aplicativo-abbalog.vercel.app)
 [![E-mail](https://img.shields.io/badge/Contato-E--mail-1B6B52?style=for-the-badge&logo=gmail&logoColor=white)](mailto:caiofarias.analistadev@gmail.com)
 
-Analista de Dados na **Abba Log Transportes** (desde jan/2023) e engenheiro de **sistemas full-stack em produção, agentes de IA offline, AppSec/LGPD e computação científica auditável**. Uno operação real de negócios (logística, custos, margens e UX em campo) com fundamentos sólidos de engenharia — dirigindo agentes de IA em fluxo **Human-in-the-Loop** com especificação estrita, revisão arquitetural, benchmarks e **145 testes automatizados** distribuídos entre os projetos abaixo.
+Analista de Dados na **Abba Log Transportes** (desde jan/2023) e engenheiro de **sistemas full-stack em produção, agentes de IA offline, AppSec/LGPD e computação científica auditável**. Uno operação real de negócios (logística, custos, margens e UX em campo) com fundamentos sólidos de engenharia — dirigindo agentes de IA em fluxo **Human-in-the-Loop** com especificação estrita, revisão arquitetural, benchmarks e **138 testes automatizados verificados em CI** distribuídos entre os 7 projetos da vitrine abaixo.
 
 Graduando em **Ciências Biológicas na Unicamp** (ingresso via ENEM em mar/2024 · previsão 2º sem/2028).
 
@@ -19,11 +19,13 @@ Graduando em **Ciências Biológicas na Unicamp** (ingresso via ENEM em mar/2024
 | --- | --- | --- | --- |
 | **[Aplicativo-AbbaLog](https://github.com/CaioScientistTI/Aplicativo-AbbaLog)** | Full-Stack em Produção (Site SEO + PWA Offline + CRM/BI + Portal) | Next.js 16 · TypeScript · Django 5/DRF · PostgreSQL Neon | [![CI](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/actions/workflows/ci.yml) · **68 testes** (`48` Django + `20` TS) · [Ao vivo](https://aplicativo-abbalog.vercel.app) |
 | **[aegis-local-ai](https://github.com/CaioScientistTI/aegis-local-ai)** | Agentes de IA Offline + RAG Híbrido + Operador PC Voz + AppSec | Python 3.12 · FastAPI · SQLite FTS5/Vetores · Ollama | [![CI](https://github.com/CaioScientistTI/aegis-local-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/aegis-local-ai/actions/workflows/ci.yml) · **12 testes** · Auto-auditoria **100/100** |
-| **[mesa-viva](https://github.com/CaioScientistTI/mesa-viva)** | Biologia de Sistemas Auditável & Bioinformática (`scRNA-seq`) | Python 3.12 · SciPy ODE · Validação Externa Cega · Web | [![CI](https://github.com/CaioScientistTI/mesa-viva/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/mesa-viva/actions/workflows/ci.yml) · **24 testes** · **154.616 células reais** |
+| **[mesa-viva](https://github.com/CaioScientistTI/mesa-viva)** | Biologia de Sistemas Auditável & Bioinformática (`scRNA-seq`) | Python 3.12 · SciPy ODE · Validação Externa Cega · Web | [![CI](https://github.com/CaioScientistTI/mesa-viva/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/mesa-viva/actions/workflows/ci.yml) · **17 testes** · **154.616 células reais** |
 | **[abbalog-data-lakehouse](https://github.com/CaioScientistTI/abbalog-data-lakehouse)** | Engenharia de Dados · Lakehouse Medallion *(arquitetura de referência / benchmark sintético)* | Python 3.12 · DuckDB · Parquet ZSTD · MinIO/S3 · Airflow | [![CI](https://github.com/CaioScientistTI/abbalog-data-lakehouse/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/abbalog-data-lakehouse/actions/workflows/ci.yml) · **11 testes** · `−93,79%` disco · `36,71×` SQL (62.062 reg. sintéticos) · `0 findings` LGPD |
 | **[idempotent-offline-sync](https://github.com/CaioScientistTI/idempotent-offline-sync)** | Biblioteca de Sistemas Distribuídos / PWA Offline-First | TypeScript Strict · IndexedDB · Mutex · Zero Deps | [![CI](https://github.com/CaioScientistTI/idempotent-offline-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/idempotent-offline-sync/actions/workflows/ci.yml) · **11 testes** · `13,76 ms` / 1.000 mutações (`O(1)`) |
 | **[lgpd-pii-guard](https://github.com/CaioScientistTI/lgpd-pii-guard)** | SDK & CLI de Privacidade LGPD, CSV Guard & LLM Guardrails | Python 3.11+ · ASGI · `logging.Filter` · Zero Deps | [![CI](https://github.com/CaioScientistTI/lgpd-pii-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/lgpd-pii-guard/actions/workflows/ci.yml) · **14 testes** · Self-scan `0 findings` |
 | **[dashboard-logistica-fretes](https://github.com/CaioScientistTI/dashboard-logistica-fretes)** | BI, KPIs Logísticos & Pipeline Analítico Auditável | Python (`Decimal`) · Looker Studio · CSV Schema Guard | [![CI](https://github.com/CaioScientistTI/dashboard-logistica-fretes/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/dashboard-logistica-fretes/actions/workflows/ci.yml) · **5 testes** · Dataset de 420 entregas |
+
+> **Quebra auditada em CI (`138` testes nos 7 repositórios acima):** `Aplicativo-AbbaLog` (**68** = 48 Django + 20 TS) · `mesa-viva` (**17**) · `lgpd-pii-guard` (**14**) · `aegis-local-ai` (**12**) · `abbalog-data-lakehouse` (**11**) · `idempotent-offline-sync` (**11**) · `dashboard-logistica-fretes` (**5**). Repositórios secundários sem workflow CI não entram nesta soma.
 
 ---
 
@@ -66,7 +68,7 @@ Plataforma individual de **Agentes de IA 100% offline (Ollama)**, **RAG Híbrido
 
 [![Mesa Viva Scientific CI](https://github.com/CaioScientistTI/mesa-viva/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/mesa-viva/actions/workflows/ci.yml)
 
-Plataforma computacional de biologia de sistemas para modelagem multiescalar e predição de regeneração muscular esquelética calibrada em **154.616 células reais de scRNA-seq** (McKellar 2021 + De Micheli 2020), com rastreabilidade `SHA-256`, **5 níveis epistemológicos explícitos** e **validação externa cega (zero leakage)** (`24/24` testes pytest em CI).
+Plataforma computacional de biologia de sistemas para modelagem multiescalar e predição de regeneração muscular esquelética calibrada em **154.616 células reais de scRNA-seq** (McKellar 2021 + De Micheli 2020), com rastreabilidade `SHA-256`, **5 níveis epistemológicos explícitos** e **validação externa cega (zero leakage)** (`17/17` testes pytest em CI).
 
 - **Auditoria forense de código científico publicado (*PLOS Comput Biol* 2025):** identificou e corrigiu 2 bugs silenciosos em `S1_Code.py` (descarte de 59 células `'Mo/M Monocytes'` e colisão de chaves `D0_FACS_01`/`02` que fazia o simplex somar `0.750` em vez de `1.000`), além de restaurar homeostase exata (`drift = 0,0`) na ODE de 12 estados.
 - **Resultado cego fora da amostra:** no novo compartimento estromal/vascular (`FAP_stem`, `FAP_remod`, `EC`), atinge **Spearman ρ = `0.9500`** e **NMAE = `0.2908`** vs. `0.3768` da interpolação empírica.
@@ -86,7 +88,7 @@ Projetos focados, sem dependências externas em runtime, extraídos de problemas
 
 ```text
 [1. Especificação]  ──▶  [2. Construção Modular]  ──▶  [3. Auditoria P0/P1/P2]  ──▶  [4. Benchmarks & CI]
- Domínio, contratos       Next.js App Router,           Segurança, LGPD, race        145 testes automatizados,
+ Domínio, contratos       Next.js App Router,           Segurança, LGPD, race        138 testes em CI,
  `/api/v1`, schemas       Django services/views,        conditions, offline          ESLint 0 avisos, tsc strict,
  e critérios de aceite    SDKs zero-dependency          IndexedDB e trade-offs       Playwright E2E e GitHub Actions
 ```
