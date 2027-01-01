@@ -1,15 +1,15 @@
 # Caio Farias
 
-**AI Engineering aplicado | Analista de Dados e Desenvolvedor Full-Stack (Next.js · TypeScript · Python/Django) · AI Agents & AppSec · Data/BI & Scientific Computing · Campinas, SP (Remoto / Híbrido)**
+**AI Engineering na Abba Log (dez/2026–atual) · AI Engineering aplicado | trajetória anterior: Analista de Dados e Desenvolvedor Full-Stack na Abba Log (jan/2023–nov/2026) (Next.js · TypeScript · Python/Django) · AI Agents & AppSec · Data/BI & Scientific Computing · Campinas, SP (Remoto / Híbrido)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Caio%20Farias-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caio-andrade-ad%C3%A3o-farias-a09bb2288)
 [![Portfólio Interativo](https://img.shields.io/badge/Portfólio-Laboratório%20Vivo-0B131E?style=for-the-badge&logo=vercel&logoColor=FFD400)](https://portfolio-caio-theta.vercel.app)
 [![Produção Abba Log](https://img.shields.io/badge/Produção-Abba%20Log-06264D?style=for-the-badge&logo=vercel&logoColor=FFD400)](https://aplicativo-abbalog.vercel.app)
 [![E-mail](https://img.shields.io/badge/Contato-E--mail-1B6B52?style=for-the-badge&logo=gmail&logoColor=white)](mailto:caiofarias.analistadev@gmail.com)
 
-Atuo com AI Engineering aplicado como Analista de Dados na **Abba Log Transportes** (desde jan/2023) e desenvolvedor de **sistemas full-stack em produção, agentes de IA offline, AppSec/LGPD e computação científica auditável**. Uno operação real de negócios (logística, custos, margens e UX em campo) com fundamentos sólidos de engenharia — dirigindo agentes de IA em fluxo **Human-in-the-Loop** com especificação estrita, revisão arquitetural, benchmarks e **138 testes automatizados verificados em CI** distribuídos entre os 7 projetos da vitrine abaixo.
+Minha trajetória na **Abba Log Transportes** evoluiu de **Analista de Dados e Desenvolvedor Full-Stack (jan/2023–nov/2026)** para **AI Engineering (dez/2026–atual)**, com AI Engineering aplicado e desenvolvedor de **sistemas full-stack em produção, agentes de IA offline, AppSec/LGPD e computação científica auditável**. Uno operação real de negócios (logística, custos, margens e UX em campo) com fundamentos sólidos de engenharia — dirigindo agentes de IA em fluxo **Human-in-the-Loop** com especificação estrita, revisão arquitetural, benchmarks e **138 testes automatizados verificados em CI** distribuídos entre os 7 projetos da vitrine abaixo.
 
-Graduando em **Ciências Biológicas na Unicamp** (ingresso via ENEM em mar/2024 · previsão 2º sem/2028). Trajetória de pesquisa: Embrapa · PIBITI · CIIC.
+**Evolução de função na Abba Log:** Analista de Dados e Desenvolvedor Full-Stack (jan/2023–nov/2026) → AI Engineering (dez/2026–atual).  Graduando em **Ciências Biológicas na Unicamp** (ingresso via ENEM em mar/2024 · previsão 2º sem/2028). Trajetória de pesquisa: Embrapa · PIBITI · CIIC.
 
 ---
 
