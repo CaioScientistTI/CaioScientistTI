@@ -9,7 +9,7 @@
 
 Minha trajetória na **Abba Log Transportes** evoluiu de **Analista de Dados e Desenvolvedor Full-Stack (jan/2023–nov/2026)** para **AI Engineering (dez/2026–atual)**, com AI Engineering aplicado e desenvolvedor de **sistemas full-stack em produção, agentes de IA offline, AppSec/LGPD e computação científica auditável**. Uno operação real de negócios (logística, custos, margens e UX em campo) com fundamentos sólidos de engenharia — dirigindo agentes de IA em fluxo **Human-in-the-Loop** com especificação estrita, revisão arquitetural, benchmarks e **138 testes automatizados verificados em CI** distribuídos entre os 7 projetos da vitrine abaixo.
 
-**Evolução de função na Abba Log:** Analista de Dados e Desenvolvedor Full-Stack (jan/2023–nov/2026) → AI Engineering (dez/2026–atual).  Graduando em **Ciências Biológicas na Unicamp** (ingresso via ENEM em mar/2024 · previsão 2º sem/2028). Trajetória de pesquisa: Embrapa · PIBITI · CIIC.
+**Evolução de função na Abba Log:** Analista de Dados e Desenvolvedor Full-Stack (jan/2023–nov/2026) → AI Engineering (dez/2026–atual).  Graduando em **Graduando em Ciências Biológicas na Unicamp** (ingresso via ENEM em mar/2024 · previsão 2º sem/2028). Trajetória de pesquisa: Embrapa · PIBITI · CIIC.
 
 ---
 
