@@ -1,19 +1,28 @@
-# Caio Andrade Adão Farias
+![Caio Andrade Adão Farias — Applied AI and Python backend, Campinas, Brazil](./caio-network.svg)
 
-**Applied AI · Python backend · Logistics**  
-Campinas, Brazil · Open to junior roles in Campinas and remote teams
+**Open to junior roles in Campinas and remote teams** · [LinkedIn](https://www.linkedin.com/in/caio-farias-dev) · [Portfolio](https://portfolio-caio-theta.vercel.app) · [Email](mailto:caiofarias.analistadev@gmail.com)
 
-What happens when a driver submits a toll receipt, loses signal and tries again? How do you tell whether a wrong AI answer started with a bad document search? These are two problems I explore in my work.
+I build software for logistics at Abba Log and study Biological Sciences at Unicamp. My work starts with questions from the field.
 
-[LinkedIn](https://www.linkedin.com/in/caio-farias-dev) · [Portfolio](https://portfolio-caio-theta.vercel.app) · [Email](mailto:caiofarias.analistadev@gmail.com)
+### 01  /  [Aegis Local AI](https://github.com/CaioScientistTI/aegis-local-ai)
 
-## Three projects to explore
+**Did the model receive the right document?** Explore how SQLite full-text search works alongside local embeddings, including what happens when the embedding service is unavailable.
 
-| Project | Engineering question | Where to start |
-| --- | --- | --- |
-| [Aegis Local AI](https://github.com/CaioScientistTI/aegis-local-ai) | How can a document search run locally when the embedding service is unavailable? | [Python retrieval code](https://github.com/CaioScientistTI/aegis-local-ai/blob/main/aegis/rag.py) · SQLite FTS5 and local vectors |
-| [Abba Log](https://github.com/CaioScientistTI/Aplicativo-AbbaLog) | How does a field application connect drivers and operations staff? | [Public site](https://aplicativo-abbalog.vercel.app) · Next.js, Django REST and PostgreSQL |
-| [Idempotent Offline Sync](https://github.com/CaioScientistTI/idempotent-offline-sync) | How can a client retry a request without duplicating its effect? | [Test workflow](https://github.com/CaioScientistTI/idempotent-offline-sync/actions) · TypeScript |
+[Retrieval code](https://github.com/CaioScientistTI/aegis-local-ai/blob/main/aegis/rag.py) · [Test runs](https://github.com/CaioScientistTI/aegis-local-ai/actions)
+
+### 02  /  [Abba Log](https://github.com/CaioScientistTI/Aplicativo-AbbaLog)
+
+**How do drivers and dispatchers share trip expenses?** A field application built with Next.js, Django REST and PostgreSQL connects mobile expense reporting to the operations dashboard.
+
+[Public site](https://aplicativo-abbalog.vercel.app) · [Build history](https://github.com/CaioScientistTI/Aplicativo-AbbaLog/actions)
+
+### 03  /  [Idempotent Offline Sync](https://github.com/CaioScientistTI/idempotent-offline-sync)
+
+**What if the connection drops after a driver submits a toll receipt?** A TypeScript queue explores how to retry requests without recording the same expense twice.
+
+[Source and benchmarks](https://github.com/CaioScientistTI/idempotent-offline-sync) · [Test runs](https://github.com/CaioScientistTI/idempotent-offline-sync/actions)
+
+---
 
 ## Em português
 
