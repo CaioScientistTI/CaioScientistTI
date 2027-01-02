@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 268" width="1000" height="268" role="img" aria-labelledby="title desc">
+<title id="title">Caio Farias — Applied AI and Python backend</title>
+<desc id="desc">Campinas, Brazil. An animated signal travels through a logistics network from field events to data and AI.</desc>
+<defs>
+ <linearGradient id="sea" x2="1" y2=".5"><stop stop-color="#071a2d"/><stop offset="1" stop-color="#093638"/></linearGradient>
+ <pattern id="dots" patternUnits="userSpaceOnUse" width="24" height="24"><circle cx="4" cy="4" r="1" fill="#82e6d0" opacity=".22"/></pattern>
+ <path id="contour" d="M480 340Q490 158 660 196T865 108T1070 25"/>
+ <path id="route" d="M550 191H598L710 79H819L903 163H1000"/>
+ <style>
+ text{font-family:Arial,Helvetica,sans-serif;fill:#f3fffd}.small{font-family:monospace;font-size:15px;letter-spacing:2px;fill:#91f9cb}
+ .flow{stroke-dasharray:32 640;animation:travel 6s linear infinite}@keyframes travel{from{stroke-dashoffset:32}to{stroke-dashoffset:-640}}
+ .pulse{animation:pulse 3s ease-in-out infinite}@keyframes pulse{50%{opacity:.3}}
+ @media(prefers-reduced-motion:reduce){.flow,.pulse{animation:none}.flow{opacity:0}}
+ </style>
+</defs>
+<rect width="1000" height="268" rx="20" fill="url(#sea)"/>
+<rect x="490" width="510" height="268" rx="20" fill="url(#dots)"/>
+<g fill="none" stroke="#59c5af" opacity=".18"><use href="#contour" transform="translate(0 90)"/>
+<use href="#contour" transform="translate(6 73)"/>
+<use href="#contour" transform="translate(12 56)"/>
+<use href="#contour" transform="translate(18 39)"/>
+<use href="#contour" transform="translate(24 22)"/>
+<use href="#contour" transform="translate(30 5)"/>
+<use href="#contour" transform="translate(36 -12)"/>
+<use href="#contour" transform="translate(42 -29)"/>
+<use href="#contour" transform="translate(48 -46)"/>
+<use href="#contour" transform="translate(54 -63)"/>
+<use href="#contour" transform="translate(60 -80)"/>
+<use href="#contour" transform="translate(66 -97)"/>
+<use href="#contour" transform="translate(72 -114)"/>
+<use href="#contour" transform="translate(78 -131)"/>
+<use href="#contour" transform="translate(84 -148)"/>
+<use href="#contour" transform="translate(90 -165)"/>
+<use href="#contour" transform="translate(96 -182)"/></g>
+<g fill="none" stroke-linejoin="round"><path d="M565 18L710 163H903L995 71M584 255L760 79L843 0M819 79V163L703 279" stroke="#7bb6b6" stroke-width="1.5" opacity=".5"/>
+<use href="#route" stroke="#57e6b3" stroke-width="3"/><use href="#route" class="flow" stroke="#f6ffb3" stroke-linecap="round" stroke-width="6"/></g>
+<g fill="#0b2939" stroke="#78f7c9" stroke-width="3"><circle cx="598" cy="191" r="8"/><circle cx="710" cy="79" r="8"/><circle cx="903" cy="163" r="8"/></g>
+<circle class="pulse" cx="903" cy="163" r="18" fill="none" stroke="#93facc"/>
+<g class="small"><text class="small" x="564" y="228">FIELD</text><text class="small" x="687" y="52">DATA</text><text class="small" x="894" y="210">AI</text></g>
+<rect x="46" y="44" width="25" height="3" fill="#8afcc8"/><text x="85" y="51" class="small">CAMPINAS / BRAZIL</text>
+<text x="42" y="129" font-size="71" font-weight="700" letter-spacing="-3">Caio Farias</text>
+<text x="46" y="177" font-size="29" font-weight="600">Applied AI &amp; Python backend</text>
+<text x="47" y="221" font-size="20" style="fill:#afd0d4">Logistics software · Scientific computing</text>
+</svg>
