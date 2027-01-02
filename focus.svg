@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="74" viewBox="0 0 920 74" role="img" aria-label="Python backend, applied AI and logistics software">
+<style>
+text{font:600 31px monospace;fill:#08796d} .cursor{fill:#08796d} @media(prefers-color-scheme:dark){text,.cursor{fill:#55e6bd}}
+.line{opacity:0;animation:type 15s linear infinite}.two{animation-delay:5s}.three{animation-delay:10s}
+@keyframes type{0%{opacity:1;clip-path:inset(0 100% 0 0)}12%,26%{opacity:1;clip-path:inset(0 0 0 0)}32%,100%{opacity:0;clip-path:inset(0 100% 0 0)}}
+.cursor{animation:blink .9s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.line,.cursor{animation:none}.one{opacity:1}}
+</style>
+<g class="line one" style="animation-timing-function:steps(28)"><text text-anchor="middle" x="450" y="48">Python backend for logistics</text><rect class="cursor" x="721.8" y="20" width="4" height="34"/></g>
+<g class="line two" style="animation-timing-function:steps(27)"><text text-anchor="middle" x="450" y="48">Applied AI and local search</text><rect class="cursor" x="712.45" y="20" width="4" height="34"/></g>
+<g class="line three" style="animation-timing-function:steps(30)"><text text-anchor="middle" x="450" y="48">Biological Sciences at Unicamp</text><rect class="cursor" x="740.5" y="20" width="4" height="34"/></g>
+</svg>
